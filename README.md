@@ -18,7 +18,7 @@ An interactive **Power BI HR Analytics Dashboard** that provides insights into e
 
 ## 📷 Dashboard Preview
 
-![Dashboard](image/HR Analatical Dashboard.png)
+![Dashboard](image/HRAnalaticalDashboard.png)
 
 ## 📌 Key Insights
 - Analyze employee attrition trends.
